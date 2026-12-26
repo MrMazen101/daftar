@@ -1,9 +1,9 @@
-[![Daftar — Cash flow for small shops. The overview and a partially paid invoice in Figma.](assets/cover.png)](https://daftar-ink-house.sappymochi2048.chatgpt.site/)
+[![Daftar — Cash flow for small shops. The overview and a partially paid invoice in Figma.](assets/cover.png)](https://mrmazen101.github.io/daftar/)
 
 <p align="center">
-  <a href="https://daftar-ink-house.sappymochi2048.chatgpt.site/"><strong>Open live demo</strong></a>
+  <a href="https://mrmazen101.github.io/daftar/"><strong>Open live demo</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://daftar-ink-house.sappymochi2048.chatgpt.site/#demo"><strong>Play walkthrough</strong></a>
+  <a href="https://mrmazen101.github.io/daftar/#demo"><strong>Play walkthrough</strong></a>
   &nbsp; · &nbsp;
   <a href="https://www.figma.com/proto/jChzzAMFI2Y3e2CRCqaLCo/Daftar?page-id=0%3A1&amp;node-id=1-2&amp;starting-point-node-id=1%3A2&amp;scaling=scale-down&amp;content-scaling=fixed">Figma prototype</a>
   &nbsp; · &nbsp;
@@ -28,7 +28,7 @@ A customer pays EGP 2,000 toward a print job worth EGP 5,000. How much can the s
 
 Open **Nile Studio** and select **Record payment**. Try **4,000** first. The invoice has only EGP 3,000 outstanding, so Daftar shows the EGP 1,000 excess and blocks the save. Select **1,000** instead to preview the new balance before saving.
 
-[![Follow invoice 1042 from a blocked overpayment to a receipt and an updated cash balance](assets/daftar-demo.gif)](https://daftar-ink-house.sappymochi2048.chatgpt.site/#demo)
+[![Follow invoice 1042 from a blocked overpayment to a receipt and an updated cash balance](assets/daftar-demo.gif)](https://mrmazen101.github.io/daftar/#demo)
 
 ### Check the totals
 
